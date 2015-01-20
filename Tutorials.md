@@ -28,7 +28,51 @@ TODO:
       `// draw other stuff`   
       `_manager.EndDraw();`   
    
-* First Window
+   
+   
+   
+
+### First Window   
+_Note: Following the basic setup above to use the _manager object._   
+
+1. Declare a Window object in the game class.
+
+      `Window _window;`   
+
+2. Instantiate the Window object.
+
+      `_window = new Window(_manager);`   
+
+3. Initialize the window object.
+
+      `_window.Init()`   
+
+4. Give the window some dimensions.
+
+      `_window.Height = 200;`   
+      `_window.Width = 300;`
+
+5. Add some text to the title bar.   
+
+      `_window.Text = "Hello World";`
+
+6. Set the position of the window.
+
+      `_window.Top = 10;`    
+      `_window.Left = 10;`
+
+7. Add the window to the Neoforce Control Manager object.
+
+      `_manager.Add(_window);`
+
+8. Launch game and see your window!
+   
+   
+   
+   
+   
+   
+
 * Buttons
 * Textbox
 * Listbox
