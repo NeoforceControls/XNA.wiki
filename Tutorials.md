@@ -24,10 +24,10 @@ TODO:
    
    5. In the main game "Draw" method, make the call to draw all the controls in the Neoforce Control Manager   
 
-      `_manager.BeginDraw(gameTime);`
-      `// draw other stuff`
-      `_manager.EndDraw();`
-
+      `_manager.BeginDraw(gameTime);`   
+      `// draw other stuff`   
+      `_manager.EndDraw();`   
+   
 * First Window
 * Buttons
 * Textbox
