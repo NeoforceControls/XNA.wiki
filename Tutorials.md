@@ -7,7 +7,7 @@ TODO:
 
       `private Manager _manager;`
 
-   2. In the main game class constructor, instantiate the manager object.  
+   2. In the game class constructor, instantiate the manager object.  
 
      `_manager = new Manager(this, graphics, "Default");`   
       _Point the manager to the skins directory to use._   
@@ -18,11 +18,11 @@ TODO:
       `base.Initialize();`   
       `_manager.Initialize();`
 
-   4. In the main game "Update" method, update the Neoforce Control Manager   
+   4. In the game class "Update" method, update the Neoforce Control Manager   
 
       `_manager.Update(gameTime);`
    
-   5. In the main game "Draw" method, make the call to draw all the controls in the Neoforce Control Manager   
+   5. In the game class "Draw" method, make the call to draw all the controls in the Neoforce Control Manager   
 
       `_manager.BeginDraw(gameTime);`   
       `// draw other stuff`   
