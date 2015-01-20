@@ -15,7 +15,7 @@ TODO:
 
    3. Initialize the Neoforce Control Manager in the "Initialize" method of the game class.  
 
-      `base.Initialize();`
+      `base.Initialize();`   
       `_manager.Initialize();`
 
    4. In the main game "Update" method, update the Neoforce Control Manager   
