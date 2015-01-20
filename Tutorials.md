@@ -7,7 +7,7 @@ TODO:
 
       `private Manager _manager;`
 
-   2. In the class constructor where you declared the Neoforce Control Manager, instantiate the manager object.  
+   2. In the main game class constructor, instantiate the manager object.  
 
      `_manager = new Manager(this, graphics, "Default");`   
       _Point the manager to the skins directory to use._   
